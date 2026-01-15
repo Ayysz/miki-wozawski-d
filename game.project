@@ -1,5 +1,5 @@
 [bootstrap]
-main_collection = /main/main.collectionc
+main_collection = /game/level/level1.collectionc
 
 [script]
 shared_state = 1
@@ -21,4 +21,8 @@ scale_mode = stretch
 
 [project]
 title = miki-wozowski
+
+[graphics]
+default_texture_min_filter = nearest
+default_texture_mag_filter = nearest
 

@@ -1,0 +1,207 @@
+image: "/assets/sprites/tilemap_characters.png"
+tile_width: 24
+tile_height: 24
+tile_spacing: 1
+collision: "/assets/sprites/tilemap_characters.png"
+convex_hulls {
+  index: 0
+  count: 14
+  collision_group: ""
+}
+convex_hulls {
+  index: 14
+  count: 12
+  collision_group: ""
+}
+convex_hulls {
+  index: 26
+  count: 14
+  collision_group: ""
+}
+convex_hulls {
+  index: 40
+  count: 12
+  collision_group: ""
+}
+convex_hulls {
+  index: 52
+  count: 14
+  collision_group: ""
+}
+convex_hulls {
+  index: 66
+  count: 12
+  collision_group: ""
+}
+convex_hulls {
+  index: 78
+  count: 14
+  collision_group: ""
+}
+convex_hulls {
+  index: 92
+  count: 12
+  collision_group: ""
+}
+convex_hulls {
+  index: 104
+  count: 16
+  collision_group: ""
+}
+convex_hulls {
+  index: 120
+  count: 14
+  collision_group: ""
+}
+convex_hulls {
+  index: 134
+  count: 12
+  collision_group: ""
+}
+convex_hulls {
+  index: 146
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 154
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 162
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 170
+  count: 10
+  collision_group: ""
+}
+convex_hulls {
+  index: 180
+  count: 10
+  collision_group: ""
+}
+convex_hulls {
+  index: 190
+  count: 10
+  collision_group: ""
+}
+convex_hulls {
+  index: 200
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 208
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 216
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 224
+  count: 6
+  collision_group: ""
+}
+convex_hulls {
+  index: 230
+  count: 10
+  collision_group: ""
+}
+convex_hulls {
+  index: 240
+  count: 9
+  collision_group: ""
+}
+convex_hulls {
+  index: 249
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 257
+  count: 11
+  collision_group: ""
+}
+convex_hulls {
+  index: 268
+  count: 8
+  collision_group: ""
+}
+convex_hulls {
+  index: 276
+  count: 10
+  collision_group: ""
+}
+collision_groups: "default"
+animations {
+  id: "anim"
+  start_tile: 1
+  end_tile: 1
+}
+animations {
+  id: "enemy_blue_big1"
+  start_tile: 22
+  end_tile: 24
+  fps: 5
+}
+animations {
+  id: "enemy_blue_small1"
+  start_tile: 19
+  end_tile: 21
+  fps: 5
+}
+animations {
+  id: "enemy_fly1"
+  start_tile: 25
+  end_tile: 27
+  fps: 5
+}
+animations {
+  id: "enemy_red_small1"
+  start_tile: 16
+  end_tile: 18
+  fps: 5
+}
+animations {
+  id: "p1"
+  start_tile: 1
+  end_tile: 2
+  fps: 5
+}
+animations {
+  id: "p2"
+  start_tile: 3
+  end_tile: 4
+  fps: 5
+}
+animations {
+  id: "p3"
+  start_tile: 6
+  end_tile: 6
+  fps: 5
+}
+animations {
+  id: "p4"
+  start_tile: 7
+  end_tile: 8
+  fps: 5
+}
+animations {
+  id: "p5"
+  start_tile: 10
+  end_tile: 11
+  fps: 5
+}
+animations {
+  id: "square"
+  start_tile: 12
+  end_tile: 13
+  fps: 5
+}
+extrude_borders: 2
