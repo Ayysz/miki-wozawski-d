@@ -40,3 +40,10 @@
 *.render_script linguist-language=Lua
 *.script linguist-language=Lua
 *.gui_script linguist-language=Lua
+
+
+*/*.jpg
+*/*.png
+*/*.wav
+*/*.mp3
+*/*.ogg
